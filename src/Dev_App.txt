@@ -1,0 +1,315 @@
+import './App.css'
+import { Accordion, AccordionSummary, Typography, AccordionDetails, Select, InputLabel, MenuItem } from '@mui/material'
+import { v4 as uuidv4 } from 'uuid';
+import {ReactComponent as MaleSilhouette} from './assets/Silhouette_Men_Shirt_Shorts.svg';
+
+function App() {
+  return (
+    <>
+      <section id="next-steps">
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel1-content`}
+              id={`${uuidv4()}-panel1-header`}
+            >
+              <Typography component="span">Helmet options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your helmet design
+            </AccordionDetails>
+            <div>
+              <InputLabel id="helmet-variant-label">Helmet variant</InputLabel>
+              <Select id="helmetVariantSelect" title='Helmet variant' label="Helmet variant" defaultValue={0}>
+                <MenuItem value={0}> Din Djarin </MenuItem>
+                <MenuItem value={1}> Boba Fett </MenuItem>
+                <MenuItem value={2}> Bo Katan </MenuItem>
+                <MenuItem value={3}> The Armorer </MenuItem>
+                <MenuItem value={4}> Paz Vizla/Heavy </MenuItem>
+              </Select>
+            </div>
+          </Accordion>
+        </div>
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel2-content`}
+              id={`${uuidv4()}-panel2-header`}
+            >
+              <Typography component="span">Chest and abdomen options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your chest plate design
+            </AccordionDetails>
+            <div>
+              <InputLabel id="helmet-variant-label">Chest piece variant</InputLabel>
+              <Select id="helmetVariantSelect" title='Chest armour variant' label="Chest armour variant" defaultValue={0}>
+                <MenuItem value={0}> Din Djarin </MenuItem>
+                <MenuItem value={1}> Boba Fett </MenuItem>
+                <MenuItem value={2}> Bo Katan/Nite Owl </MenuItem>
+                <MenuItem value={3}> The Armorer </MenuItem>
+                <MenuItem value={4}> Paz Vizla/Heavy </MenuItem>
+              </Select>
+            </div>
+            <Accordion>
+              <AccordionSummary
+                aria-controls={`${uuidv4()}-sub-panel1-content`}
+                id={`${uuidv4()}-sub-panel1-header`}
+              >
+                <Typography component="span">Abdomen options</Typography>
+              </AccordionSummary>
+              <AccordionDetails>
+                Choose the shape, colour, style and other attributes for your abdomen armour design
+              </AccordionDetails>
+              <div>
+                <InputLabel id="abdomen-variant-label">Abdomen armour variant</InputLabel>
+                <Select id="abdomenVariantSelect" title='Ab armour' label="Ab armour variant" defaultValue={0}>
+                  <MenuItem value={0}> None </MenuItem>
+                  <MenuItem value={1}> Din Djarin </MenuItem>
+                  <MenuItem value={2}> Paz Vizla/Heavy </MenuItem>
+                </Select>
+              </div>
+            </Accordion>
+          </Accordion>
+        </div>
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel3-content`}
+              id={`${uuidv4()}-panel3-header`}
+            >
+              <Typography component="span">Left Shoulder options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your left shoulder
+            </AccordionDetails>
+            <div>
+              <InputLabel id="left-shoulder-variant-label">Left shoulder bell variant</InputLabel>
+              <Select id="leftBellVariantSelect" title='Left shoulder armour variant' label="Left shoulder armour variant" defaultValue={0}>
+                <MenuItem value={0}> None </MenuItem>
+                <MenuItem value={1}> Din Djarin/ridged </MenuItem>
+                <MenuItem value={2}> Paz Vizla/Heavy </MenuItem>
+                <MenuItem value={3}> Axe Woves/mercenary </MenuItem>
+                <MenuItem value={4}> Nite Owl </MenuItem>
+              </Select>
+            </div>
+          </Accordion>
+        </div>
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel1-content`}
+              id={`${uuidv4()}-panel1-header`}
+            >
+              <Typography component="span">Right Shoulder options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your right shoulder
+            </AccordionDetails>
+            <div>
+              <InputLabel id="right-shoulder-variant-label">Right shoulder bell variant</InputLabel>
+              <Select id="rightVariantSelect" title='Right shoulder armour variant' label="Right shoulder armour variant" defaultValue={0}>
+                <MenuItem value={0}> None </MenuItem>
+                <MenuItem value={1}> Din Djarin/ridged </MenuItem>
+                <MenuItem value={2}> Paz Vizla/Heavy </MenuItem>
+                <MenuItem value={3}> Axe Woves/mercenary </MenuItem>
+                <MenuItem value={4}> Nite Owl </MenuItem>
+              </Select>
+            </div>
+          </Accordion>
+        </div>
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel1-content`}
+              id={`${uuidv4()}-panel1-header`}
+            >
+              <Typography component="span">Waist and hips options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your waist plates
+            </AccordionDetails>
+            <div>
+              <InputLabel id="hip-plate-selector-label">Hip plate selector</InputLabel>
+              <Select defaultValue={7} id="hipPlateSelect" title='Hip plate selector' label="Hip plate selection">
+                <MenuItem value={0}>None</MenuItem>
+                <MenuItem value={1}>Just the back</MenuItem>
+                <MenuItem value={2}>Just the left</MenuItem>
+                <MenuItem value={3}>Just the right</MenuItem>
+                <MenuItem value={4}>Back and left</MenuItem>
+                <MenuItem value={5}>Back and right</MenuItem>
+                <MenuItem value={6}>Left and right</MenuItem>
+                <MenuItem value={7}>All three</MenuItem>
+              </Select>
+            </div>
+          </Accordion>
+        </div>
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel1-content`}
+              id={`${uuidv4()}-panel1-header`}
+            >
+              <Typography component="span">Left thigh options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your left thigh
+            </AccordionDetails>
+            <div>
+              <InputLabel id="left-thigh-variant-label">Left thigh plate variant</InputLabel>
+              <Select id="leftThighPlateSelect" title='Left thigh plate variant' label="Left thigh plate variant" defaultValue={0}>
+                <MenuItem value={0}> None </MenuItem>
+                <MenuItem value={1}> Din Djarin/ridged small </MenuItem>
+                <MenuItem value={2}> Din Djarin/big irregular </MenuItem>
+                <MenuItem value={3}> Paz Vizla/Heavy </MenuItem>
+                <MenuItem value={4}> Axe Woves/mercenary bigger plate </MenuItem>
+                <MenuItem value={5}> Axe Woves/mercenary smaller plate </MenuItem>
+                <MenuItem value={6}> Nite Owl </MenuItem>
+              </Select>
+            </div>
+          </Accordion>
+        </div>
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel1-content`}
+              id={`${uuidv4()}-panel1-header`}
+            >
+              <Typography component="span">Right thigh options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your right thigh
+            </AccordionDetails>
+            <div>
+              <InputLabel id="right-thigh-plate-variant-label">Right thigh plate</InputLabel>
+              <Select id="rightThighPlateSelect" title='Right thigh plate variant' label="Right thigh plate" defaultValue={0}>
+                <MenuItem value={0}> None </MenuItem>
+                <MenuItem value={1}> Din Djarin/ridged small </MenuItem>
+                <MenuItem value={2}> Din Djarin/big irregular </MenuItem>
+                <MenuItem value={3}> Paz Vizla/Heavy </MenuItem>
+                <MenuItem value={4}> Axe Woves/mercenary bigger plate </MenuItem>
+                <MenuItem value={5}> Axe Woves/mercenary smaller plate </MenuItem>
+                <MenuItem value={6}> Nite Owl </MenuItem>
+              </Select>
+            </div>
+          </Accordion>
+        </div>
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel1-content`}
+              id={`${uuidv4()}-panel1-header`}
+            >
+              <Typography component="span">Left knee and shin options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your left knee and shin
+            </AccordionDetails>
+            <Accordion>
+              <AccordionSummary
+                aria-controls={`${uuidv4()}-panel1-content`}
+                id={`${uuidv4()}-panel1-header`}
+              >
+                <Typography component="span">Left knee options</Typography>
+              </AccordionSummary>
+              <AccordionDetails>
+                Choose the shape, colour, style and other attributes for your left knee
+              </AccordionDetails>
+              <div>
+                <InputLabel id="left-knee-selector-label">Left knee armour selector</InputLabel>
+                <Select defaultValue={1} id="hipPlateSelect" title='Hip plate selector' label="Hip plate selection">
+                  <MenuItem value={0}>None</MenuItem>
+                  <MenuItem value={1}>Knee armour</MenuItem>
+                  <MenuItem value={2}>"Shnee", shin with integrated kneeplate</MenuItem>
+                  <MenuItem value={3}>Shin with no knee</MenuItem>
+                  <MenuItem value={4}>Wraps</MenuItem>
+                </Select>
+              </div>
+            </Accordion>
+            <Accordion>
+              <AccordionSummary
+                aria-controls={`${uuidv4()}-panel1-content`}
+                id={`${uuidv4()}-panel1-header`}
+              >
+                <Typography component="span">Left shin options</Typography>
+              </AccordionSummary>
+              <AccordionDetails>
+                Choose the shape, colour, style and other attributes for your left knee
+              </AccordionDetails>
+              <div>
+                <InputLabel id="left-knee-selector-label">Left knee armour selector</InputLabel>
+                <Select defaultValue={1} id="hipPlateSelect" title='Hip plate selector' label="Hip plate selection">
+                  <MenuItem value={0}>None</MenuItem>
+                  <MenuItem value={1}>"Shnee", shin with integrated kneeplate</MenuItem>
+                  <MenuItem value={2}>Shin with no knee</MenuItem>
+                  <MenuItem value={3}>Wraps</MenuItem>
+                </Select>
+              </div>
+            </Accordion>
+          </Accordion>
+        </div>
+        <div>
+          <Accordion>
+            <AccordionSummary
+              aria-controls={`${uuidv4()}-panel1-content`}
+              id={`${uuidv4()}-panel1-header`}
+            >
+              <Typography component="span">Right knee and shin options</Typography>
+            </AccordionSummary>
+            <AccordionDetails>
+              Choose the shape, colour, style and other attributes for your right knee and shin
+            </AccordionDetails>
+            <Accordion>
+              <AccordionSummary
+                aria-controls={`${uuidv4()}-panel1-content`}
+                id={`${uuidv4()}-panel1-header`}
+              >
+                <Typography component="span">Right knee options</Typography>
+              </AccordionSummary>
+              <AccordionDetails>
+                Choose the shape, colour, style and other attributes for your right knee
+              </AccordionDetails>
+              <div>
+                <InputLabel id="right-knee-selector-label">Right knee armour selector</InputLabel>
+                <Select defaultValue={1} id="rightKneeSelect" title='Right knee selector' label="Right knee selection">
+                  <MenuItem value={0}>None</MenuItem>
+                  <MenuItem value={1}>Knee armour</MenuItem>
+                  <MenuItem value={2}>"Shnee", shin with integrated kneeplate</MenuItem>
+                  <MenuItem value={3}>Shin with no knee</MenuItem>
+                  <MenuItem value={4}>Wraps</MenuItem>
+                </Select>
+              </div>
+            </Accordion>
+            <Accordion>
+              <AccordionSummary
+                aria-controls={`${uuidv4()}-panel1-content`}
+                id={`${uuidv4()}-panel1-header`}
+              >
+                <Typography component="span">Right shin options</Typography>
+              </AccordionSummary>
+              <AccordionDetails>
+                Choose the shape, colour, style and other attributes for your right knee
+              </AccordionDetails>
+              <div>
+                <InputLabel id="right-knee-selector-label">right knee armour selector</InputLabel>
+                <Select defaultValue={1} id="rightShinSelect" title='Right shin selector' label="Right shin selector">
+                  <MenuItem value={0}>None</MenuItem>
+                  <MenuItem value={1}>"Shnee", shin with integrated kneeplate</MenuItem>
+                  <MenuItem value={2}>Shin with no knee</MenuItem>
+                  <MenuItem value={3}>Wraps</MenuItem>
+                </Select>
+              </div>
+            </Accordion>
+          </Accordion>
+        </div>
+        <div>
+          <img src={MaleSilhouette} />
+        </div>
+      </section>
+
+      <section id="spacer"></section>
+    </>
+  )
+}
+
+export default App
